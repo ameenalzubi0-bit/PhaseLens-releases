@@ -24,3 +24,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24478793"
     description: "Concept DOI: always resolves to the latest archived version."
+  - type: doi
+    value: "10.5281/zenodo.24566889"
+    description: "Version DOI for release 1.0.1."
