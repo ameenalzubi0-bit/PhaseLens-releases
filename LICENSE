@@ -1,0 +1,135 @@
+PHASELENS
+
+End User License Agreement
+
+PhaseLens Closed Beta License v1.0 · Effective date: 15 November 2026
+
+Please read this Agreement carefully before installing or using PhaseLens. By clicking "I Agree", entering a Serial Key during installation or in the Software, or using the Software, you accept these terms. If you do not agree, do not install or use the Software.
+
+1. Definitions
+
+1.1 "Licensor" means Amin Ahmad Amin Al-Zu'bi, the author and owner of PhaseLens.
+
+1.2 "Software" means PhaseLens, an X-ray diffraction (XRD) analysis program, including its installer, updates, documentation, and any files supplied with it.
+
+1.3 "Licensee" or "you" means the individual to whom the Licensor issued a Serial Key.
+
+1.4 "Serial Key" means the unique activation code issued by the Licensor to the Licensee.
+
+1.5 "Results" means any data, figures, phase identifications, quantifications, or reports produced with the Software.
+
+2. License Grant
+
+2.1 Subject to this Agreement, the Licensor grants you a free, personal, non-exclusive, non-transferable, revocable license to install and use the Software for research, education, and internal professional work.
+
+2.2 Each Serial Key is issued to one named person and activates the Software on one (1) device only. That device may be your own computer or a shared computer at your institution, such as a laboratory computer, provided that only you use the Software on it under your Serial Key. Other people who use the same computer need their own Serial Key and their own user account on that computer. Moving the license to a new device requires the Licensor to reset or reissue the Serial Key. Installation and activation require an internet connection, and the Software must connect at least once every 14 days to verify the license; if it cannot, it may stop working until it reconnects. You may not share, publish, sell, or transfer your Serial Key.
+
+2.3 The Software is provided free of charge. The Licensor may introduce paid editions in the future; this does not affect the free license already granted under this version.
+
+3. Restrictions
+
+Except as allowed under Section 4.3, you may not, and may not allow anyone else to:
+
+3.1 copy, distribute, sublicense, rent, lend, or sell the Software or any part of it;
+
+3.2 modify, translate, or create derivative works of the Software;
+
+3.3 decompile, disassemble, or reverse engineer the Software, except where applicable law expressly allows it;
+
+3.4 bypass, disable, or tamper with the Serial Key, the activation or verification process, or any licensing mechanism;
+
+3.5 remove or alter any copyright, trademark, attribution, or embedded license notices;
+
+3.6 use the Software to build a competing product, or offer it as a hosted or paid service to third parties.
+
+4. Ownership and Trademark
+
+4.1 The Software is licensed, not sold. The Licensor keeps all rights, title, and interest in the Software, including all copyrights and other intellectual property.
+
+4.2 "PhaseLens" and its logo are the Licensor's names and marks. You may use the name only to refer to and cite the Software, not to name or promote another product.
+
+4.3 Third-Party Components. The Software includes third-party components licensed under their own open-source or open-content licenses, including MIT, BSD, Apache-2.0, MPL-2.0, SIL Open Font License, and CC0. Those components are governed by their own licenses, not by this Agreement, and nothing in this Agreement limits your rights under those licenses. A list of these components, their licenses, and where to obtain the source code of MPL-2.0 components is provided in licenses/THIRD-PARTY-NOTICES.txt, installed with the Software.
+
+5. Attribution and Citation (Mandatory)
+
+5.1 Any publication, thesis, dissertation, report, poster, presentation, patent, or dataset that uses Results must clearly acknowledge the Software by name and cite it using the citation in Schedule A, or the citation the Licensor publishes at the time.
+
+5.2 The acknowledgement must appear in the methods, acknowledgements, or references section, or another place a reader would reasonably find it.
+
+5.3 This obligation continues after this Agreement ends for any work that used Results obtained while it was in force.
+
+6. Your Data and Results
+
+6.1 You own your input data and the Results you produce, subject to Section 5.
+
+6.2 You are solely responsible for checking the accuracy of Results before relying on or publishing them. The Software is an analysis aid and does not replace expert judgement.
+
+6.3 What is never sent. The Software does not send your XRD data, Results, project files, or file names and paths to the Licensor, except files you choose to attach to feedback under Section 6.5.
+
+6.4 License data. During installation, the installer sends the Serial Key to check that it is valid. During activation and license checks, the Software sends the Serial Key, a hashed hardware fingerprint (a one-way hash that does not reveal your hardware details, but identifies your device and is linked to your Serial Key), the Software version, and a random one-time code used to protect the request. The server replies with your license status, your name, the license expiry date, the server time, and update or service notices. The Licensor stores: the name and email linked to your Serial Key, the Serial Key, the hardware fingerprint, the license status, the activation date, the expiry date, the time of the last check, the Software version, the number of checks, and a log of each request (time, Serial Key, action, and result).
+
+6.5 Feedback. Only when you choose to send feedback, the Software sends the feedback type, your text, your license ID, the Software version, and any screenshot or log file you choose to attach. Log files may contain file names or folder paths from your computer; you can review them before sending.
+
+6.6 Usage statistics (optional). Only if you opt in, the Software sends anonymous usage statistics once a day: the date, which features were used and how often, session length, the Software version, and the operating system. These statistics are sent separately from license checks and contain no Serial Key, license ID, hardware fingerprint, or other identifier. You can turn this off at any time in Settings.
+
+6.7 Storage and retention. The Licensor stores this information in Google services (Google Sheets and Google Drive) under the Licensor's account, and uses it only to manage licenses, support users, and improve the Software. It is not sold or shared with third parties. The Licensor keeps license data while your license is active and for up to 12 months after it ends, then deletes it, except where needed to resolve a dispute. You may ask for a copy of your data, or for its deletion, by emailing the address in Section 12.4; deleting your license data ends your license.
+
+6.8 On your device. The Software stores your license information in your user application-data folder so that it keeps working after updates. Files and reports exported by the Software contain embedded metadata recording your license ID, the Software version, the analysis date, and a fingerprint (hash) of the exported file. Exported reports also show a visible line at the bottom with your name, in the form "Licensed to: <your name> — analysed with PhaseLens v<version>". Please keep this in mind before sending a report to a journal or to anyone else. Project files saved by the Software also record your license ID, the operating system version, and the versions of the Software and its scientific libraries, so that an analysis can be reproduced. You must not remove or alter this metadata or this line.
+
+6.9 Updates. When it starts, and when you choose Help > Check for updates, the Software contacts the Licensor's public releases repository on GitHub (api.github.com, and github.com or objects.githubusercontent.com to download) to learn whether a newer version exists. This request sends no Serial Key, license ID, hardware fingerprint, project data, or setting; it identifies only the Software and its version, and GitHub can see your internet address, as with any download. Downloaded installers are checked against a digital signature held by the Licensor before they run. You can turn off the check at start in Settings. When the Licensor marks an update as mandatory, the Software does not open until it has been installed.
+
+7. Feedback
+
+If you send suggestions, bug reports, or feature requests, the Licensor may use them freely to improve the Software, without obligation to you.
+
+8. Beta Status and No Warranty
+
+8.1 The Software is a pre-release (beta) version and may contain errors.
+
+8.2 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF ACCURACY, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+9. Limitation of Liability
+
+9.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR IS NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF DATA, RESULTS, PROFITS, OR RESEARCH TIME, ARISING FROM USE OF OR INABILITY TO USE THE SOFTWARE.
+
+9.2 Because the Software is provided free of charge, the Licensor's total liability under this Agreement will not exceed zero (0) JOD, or the lowest amount permitted by applicable law.
+
+10. Term and Termination
+
+10.1 This Agreement remains in effect until the expiry date linked to your Serial Key, if any, or until terminated. The Licensor may extend the expiry date at its discretion.
+
+10.2 The Licensor may revoke your Serial Key and terminate this Agreement at any time, with or without cause, by notice to you, including by email.
+
+10.3 This Agreement ends automatically if you breach it.
+
+10.4 On termination you must stop using and delete all copies of the Software. Sections 4, 5, 6.8, 8, 9, and 12 survive termination.
+
+11. Changes and Future Versions
+
+11.1 The Licensor may release later versions under different terms, including a version without a Serial Key or an open-source or source-available license.
+
+11.2 Each version is governed by the license supplied with it. A new license for a later version does not change the terms that apply to a version you already received, unless you accept the new terms.
+
+11.3 The Licensor may require you to install an update before continuing to use the Software, or may disable older versions remotely, for example to fix errors that could affect Results.
+
+12. Governing Law and General Terms
+
+12.1 This Agreement is governed by the laws of the Hashemite Kingdom of Jordan. The courts of Amman have jurisdiction over any dispute.
+
+12.2 If any provision is found unenforceable, the rest of the Agreement remains in effect.
+
+12.3 This Agreement is the entire agreement between you and the Licensor about the Software.
+
+12.4 Contact: phaselenss@gmail.com.
+
+13. Acceptance
+
+By clicking "I Agree" or entering your Serial Key, you confirm that you have read, understood, and accepted this Agreement.
+
+Schedule A — Required Citation
+
+Amin Ahmad Amin Al-Zu'bi. PhaseLens: X-ray diffraction analysis software, version <the version you used>, <year of that version>.
+
+If the Licensor has published a DOI for the Software, add it at the end of the citation. The exact citation for your version, including the DOI when available, is shown in the Software under About > Cite PhaseLens.
+
+Suggested acknowledgement: "XRD data were analysed using PhaseLens v<version> (Amin Ahmad Amin Al-Zu'bi, <year>)."
