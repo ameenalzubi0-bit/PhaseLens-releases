@@ -1,0 +1,5 @@
+# This repository holds PhaseLens installers, documentation and the
+# GitHub Pages landing page. The application source (C#, Python) is in a
+# private repository, so the files here are marked as documentation and
+# GitHub does not label the repository as HTML.
+* linguist-documentation
