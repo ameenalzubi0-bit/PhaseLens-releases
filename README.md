@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Download-PhaseLens%201.0.1%20for%20Windows-8a5a2b?style=for-the-badge" alt="Download PhaseLens">
+    <img src="https://img.shields.io/badge/Download-PhaseLens%201.5.0%20for%20Windows-8a5a2b?style=for-the-badge" alt="Download PhaseLens">
   </a>
 </p>
 
@@ -89,13 +89,15 @@ The interface is a native Windows application (WPF). The scientific calculations
 
 A typical session:
 
-1. **Import** a measured pattern: text files (XY, XYE, CSV, TSV, ASC, DAT, start-step-end text) and Malvern Panalytical XRDML 1.0 to 1.5. The import dialog shows what was read and what is still unknown (radiation, axis, intensity type) and asks you to confirm it.
+1. **Import** a measured pattern: text files (XY, XYE, CSV, TSV, ASC, DAT, start-step-end text), Malvern Panalytical XRDML 1.0 to 1.5, Bruker (UXD, RAW 1.01, RAW 4.00, BRML), Rigaku (RAW, RAS, RASX) and GSAS powder data. The import dialog shows what was read and what is still unknown (radiation, axis, intensity type) and asks you to confirm it.
 2. **Prepare** the pattern with processing steps that you apply deliberately, each stored as a new, versioned result: analysis range, background, K-alpha2 stripping, smoothing, zero-shift and sample-displacement correction, slit conversion, and display axis conversion (2-theta, d, q, 1/d).
 3. **Detect and fit peaks:** peak detection, then peak fitting with a pseudo-Voigt profile, plus measurement quality control (QC).
 4. **Search and match:** peak search-match, strongest-lines search, residual searching and whole-pattern (PFSM) matching against the bundled reference library, with element restraints and presets. The **Advisor** and a guided search workflow suggest the next step and say why.
-5. **Quantify** the identified phases by reference intensity ratio (RIR), the internal-standard method, degree of crystallinity, and element-composition comparison.
-6. **Report and export:** PDF, HTML, JSON and CSV reports; publication figures (SVG, PDF, PNG, TIFF at 300 or 600 dpi); a generated methods paragraph with citations; data exports; and a reproducibility package.
-7. **Re-analyse** a saved project: every stored stage is replayed from the exact request saved with its result, and the report states whether the replay is identical.
+5. **Quantify** the identified phases by reference intensity ratio (RIR), the internal-standard method, degree of crystallinity, element-composition comparison, PONKCS, or an external standard, with detection and quantification limits.
+6. **Refine** with Rietveld or Le Bail through GSAS-II (installed by you), with bootstrap standard errors and Berar-Lelann probable errors, and get **crystallite size and strain** (Scherrer, Williamson-Hall, size-strain plot) with instrument broadening.
+7. **Compare** patterns, build series and see results across samples in one table.
+8. **Report and export:** PDF, HTML, JSON and CSV reports; publication figures (SVG, PDF, PNG, TIFF at 300 or 600 dpi); a generated methods paragraph with citations; data exports; and a reproducibility package.
+9. **Re-analyse** a saved project: every stored stage is replayed from the exact request saved with its result, and the report states whether the replay is identical.
 
 Also included: crash recovery, a diagnostics package, a bundled starter reference release built from the Crystallography Open Database (COD), a user library for your own phases (CIF import), a headless command-line tool (`phaselens-cli.exe`), and a signed automatic update check.
 
@@ -208,17 +210,17 @@ Corundum as a minor phase is overestimated in the round robin (for example 10.3 
 
 ## Download and verify
 
-1. Open the [latest release](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest) and download `PhaseLens-Setup-1.0.1.exe`.
+1. Open the [latest release](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest) and download `PhaseLens-Setup-1.5.0.exe`.
 2. Optional check of the download. In PowerShell:
 
 ```powershell
-(Get-FileHash .\PhaseLens-Setup-1.0.1.exe -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash .\PhaseLens-Setup-1.5.0.exe -Algorithm SHA256).Hash.ToLower()
 ```
 
 The value must equal the one in `SHA256SUMS`:
 
 ```text
-122a093030d26e86560abfd2c7e08f028c9cb8b9df36d402429c24ba927944b5  PhaseLens-Setup-1.0.1.exe
+9a2e1df4bed5fac8f67f36e744d84978075943daf4feb5e4c15f2c98c7f28f4d  PhaseLens-Setup-1.5.0.exe
 ```
 
 `SHA256SUMS` is signed (RSA 3072, SHA-256) and `SHA256SUMS.sig` is the signature. The program verifies the same signature before it installs an update; a download that fails the check is deleted.
@@ -247,11 +249,11 @@ The value must equal the one in `SHA256SUMS`:
 
 ## Licence and citation
 
-PhaseLens 1.0.1 is free and closed source, released under the **PhaseLens Closed Beta License v1.0** (shown in the installer and at first start). Each serial key is issued to one person and activates one computer. Exported files and saved projects carry a watermark (licence ID, version, analysis date, file fingerprint), and reports show "Licensed to: name".
+PhaseLens 1.5.0 is free and closed source, released under the **PhaseLens Closed Beta License v1.0** (shown in the installer and at first start). Each serial key is issued to one person and activates one computer. Exported files and saved projects carry a watermark (licence ID, version, analysis date, file fingerprint), and reports show "Licensed to: name".
 
 If you use PhaseLens in your work, please cite it (Help > About PhaseLens > Copy citation):
 
-> Al-Zu'bi, A. A. A. PhaseLens: X-ray diffraction analysis software, version 1.0.1. https://doi.org/10.5281/zenodo.24478793
+> Al-Zu'bi, A. A. A. PhaseLens: X-ray diffraction analysis software, version 1.5.0. https://doi.org/10.5281/zenodo.24478793
 
 Third-party components keep their own licences; the installed folder holds `licenses/THIRD-PARTY-NOTICES.txt`.
 
@@ -262,18 +264,18 @@ Third-party components keep their own licences; the installed folder holds `lice
 These are stated in the release notes and kept visible on purpose.
 
 - Mixtures are found less reliably than single phases, and the score column is titled "Score (preview)". A score is a ranking aid, not a probability.
-- Peak-list RIR is biased for complex phases with overlapping peaks; whole-pattern methods are planned for v1.5.
+- Peak-list RIR is biased for complex phases with overlapping peaks; use Rietveld refinement for them.
 - Normalised fractions do not exclude amorphous content. Only an internal standard or the degree of crystallinity measures it.
 - Peak search and the first plot frame miss their speed targets on the reference machine (an Intel i7-3540M with 4 GB RAM). Results are identical; only the time is longer.
-- Bruker and Rigaku raw formats are not read in 1.0. Import them as XY or XRDML.
-- No detection limit (LOD/LOQ) and no bootstrap uncertainty yet.
+- Refinement needs GSAS-II 5851, which you install yourself, and supports Bragg-Brentano reflection geometry with isotropic size and strain models, without microabsorption correction.
+- Projects saved by 1.5.0 cannot be opened by 1.0.x.
+- Installed 1.0.0 and 1.0.1 cannot update by themselves, because the key that signs updates was replaced. Download the installer.
 - Installation and activation cannot be done offline.
 
 [Back to top](#table-of-contents)
 
 ## Roadmap
 
-- **v1.5:** Rietveld and Le Bail refinement through a user-installed GSAS-II connector, and crystallite size with instrument broadening.
 - **v2.0:** indexing, structure viewer, recipes, batch processing, folder watch, teaching mode.
 - **Later:** FullProf, BGMN and ICDD connectors.
 
