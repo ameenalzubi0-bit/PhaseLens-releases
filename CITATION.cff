@@ -27,6 +27,3 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24566889"
     description: "Version DOI for release 1.0.1."
-  - type: doi
-    value: "10.5281/zenodo.25611599"
-    description: "Version DOI for release 1.5.0."
