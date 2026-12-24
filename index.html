@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://ameenalzubi0-bit.github.io/PhaseLens-releases/docs/main-window-light.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PhaseLens","applicationCategory":"ScienceApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.5.0","url":"https://ameenalzubi0-bit.github.io/PhaseLens-releases/","downloadUrl":"https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest","author":{"@type":"Person","name":"Amin Al-Zu'bi"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PhaseLens","applicationCategory":"ScienceApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.0.1","url":"https://ameenalzubi0-bit.github.io/PhaseLens-releases/","downloadUrl":"https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest","author":{"@type":"Person","name":"Amin Al-Zu'bi"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +88,7 @@ footer{padding:36px 0;color:var(--muted);font-size:15px;text-align:center}
   <h1>Powder X-ray diffraction analysis where <em>every assumption is stated</em></h1>
   <p>Import, prepare, find peaks, identify phases and quantify them. PhaseLens never guesses the wavelength, the axis or the units, and stores every setting with the result.</p>
   <div class="cta">
-    <a class="btn" href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest">Download PhaseLens 1.5.0</a>
+    <a class="btn" href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest">Download PhaseLens 1.0.1</a>
     <a class="btn ghost" href="#features">See what it does</a>
   </div>
   <div class="meta">Free. Windows 10 and 11, 64-bit. Closed Beta License v1.0.</div>
@@ -105,13 +105,11 @@ footer{padding:36px 0;color:var(--muted);font-size:15px;text-align:center}
   <span class="eyebrow">Features</span><h2>What PhaseLens does</h2>
   <p class="lead">A complete powder XRD workflow in one native Windows application. Calculations run in a separate worker process, so the window stays responsive.</p>
   <div class="grid">
-    <div class="card"><h3>Import</h3><p>XY, XYE, CSV, TSV, ASC, DAT Malvern Panalytical XRDML, Bruker (UXD, RAW, BRML), Rigaku (RAW, RAS, RASX) and GSAS powder data. The dialog shows what was read and what you must still confirm.</p></div>
+    <div class="card"><h3>Import</h3><p>XY, XYE, CSV, TSV, ASC, DAT and Malvern Panalytical XRDML 1.0 to 1.5. The dialog shows what was read and what you must still confirm.</p></div>
     <div class="card"><h3>Prepare</h3><p>Range, background, K-alpha2 stripping, smoothing, zero-shift and displacement correction, and axis conversion (2-theta, d, q, 1/d). Each step is a new versioned result.</p></div>
     <div class="card"><h3>Peaks</h3><p>Peak detection and pseudo-Voigt fitting with measurement quality control.</p></div>
     <div class="card"><h3>Search and match</h3><p>Peak search-match, strongest lines, residual searching and whole-pattern matching against a bundled COD-based reference library, with element restraints.</p></div>
     <div class="card"><h3>Quantify</h3><p>Reference intensity ratio, internal standard, degree of crystallinity and element-composition comparison, with refusals when a method does not apply.</p></div>
-    <div class="card"><h3>Refine and size</h3><p>Rietveld and Le Bail refinement through GSAS-II (installed by you), and crystallite size and strain with instrument broadening.</p></div>
-    <div class="card"><h3>Compare</h3><p>Several patterns in one project: overlay, stack, scaled difference, series and a results table across samples.</p></div>
     <div class="card"><h3>Report</h3><p>PDF, HTML, JSON and CSV reports, publication figures at 300 or 600 dpi, a generated methods paragraph with citations and a reproducibility package.</p></div>
     <div class="card"><h3>Re-analysis</h3><p>Replay a saved project from the exact stored requests. The report states whether the replay is identical.</p></div>
     <div class="card"><h3>User library</h3><p>Add your own phases by CIF import, alongside the bundled reference release.</p></div>
@@ -182,18 +180,18 @@ footer{padding:36px 0;color:var(--muted);font-size:15px;text-align:center}
 
 <section class="alt" id="download"><div class="wrap">
   <span class="eyebrow">Download</span><h2>Get PhaseLens</h2>
-  <p class="lead">Version 1.5.0 for Windows 10 and 11, 64-bit.</p>
+  <p class="lead">Version 1.0.1 for Windows 10 and 11, 64-bit.</p>
   <div class="two">
     <div>
       <ol class="clean">
-        <li>Download <code>PhaseLens-Setup-1.5.0.exe</code> from the latest release.</li>
+        <li>Download <code>PhaseLens-Setup-1.0.1.exe</code> from the latest release.</li>
         <li>Optional: verify the download in PowerShell.</li>
         <li>Run the setup. It installs per user. The first start unpacks the reference release (about 209 000 files, 1.36 GB).</li>
         <li>Enter the serial key you received and activate online.</li>
       </ol>
       <p><a class="btn" href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/latest">Download from GitHub Releases</a></p>
-      <pre>(Get-FileHash .\PhaseLens-Setup-1.5.0.exe -Algorithm SHA256).Hash.ToLower()
-# 9a2e1df4bed5fac8f67f36e744d84978075943daf4feb5e4c15f2c98c7f28f4d</pre>
+      <pre>(Get-FileHash .\PhaseLens-Setup-1.0.1.exe -Algorithm SHA256).Hash.ToLower()
+# 122a093030d26e86560abfd2c7e08f028c9cb8b9df36d402429c24ba927944b5</pre>
       <div class="note">SHA256SUMS is signed (RSA 3072, SHA-256). The program verifies the same signature before it installs an update.</div>
     </div>
     <div class="card"><h3>System requirements</h3>
@@ -211,13 +209,14 @@ footer{padding:36px 0;color:var(--muted);font-size:15px;text-align:center}
   <span class="eyebrow">Honest scope</span><h2>Known limitations and roadmap</h2>
   <p class="lead">Stated in the release notes and kept visible on purpose.</p>
   <div class="two half">
-    <div class="card"><h3>Limitations in 1.5</h3><ul class="clean">
+    <div class="card"><h3>Limitations in 1.0</h3><ul class="clean">
       <li>Mixtures are found less reliably than single phases. The score is a ranking aid, not a probability.</li>
       <li>Peak-list RIR is biased for complex phases with overlapping peaks.</li>
       <li>Normalised fractions do not exclude amorphous content.</li>
-      <li>Refinement needs GSAS-II, which you install yourself.</li>
-      <li>Installed 1.0.x cannot update by itself. Download the installer.</li></ul></div>
+      <li>Bruker and Rigaku raw formats are not read. Import as XY or XRDML.</li>
+      <li>No detection limit or bootstrap uncertainty yet.</li></ul></div>
     <div class="card"><h3>Roadmap</h3><ul class="clean">
+      <li><b>v1.5:</b> Rietveld and Le Bail refinement through a user-installed GSAS-II connector, and crystallite size with instrument broadening.</li>
       <li><b>v2.0:</b> indexing, structure viewer, recipes, batch processing, folder watch, teaching mode.</li>
       <li><b>Later:</b> FullProf, BGMN and ICDD connectors.</li></ul></div>
   </div>
@@ -235,10 +234,10 @@ footer{padding:36px 0;color:var(--muted);font-size:15px;text-align:center}
 
 <div class="cite"><div class="wrap">
   <h2>Citing PhaseLens</h2>
-  <blockquote>Al-Zu'bi, A. A. A. PhaseLens: X-ray diffraction analysis software, version 1.5.0. <a href="https://doi.org/10.5281/zenodo.24478793" style="color:inherit">doi:10.5281/zenodo.24478793</a></blockquote>
+  <blockquote>Al-Zu'bi, A. A. A. PhaseLens: X-ray diffraction analysis software, version 1.0.1. <a href="https://doi.org/10.5281/zenodo.24478793" style="color:inherit">doi:10.5281/zenodo.24478793</a></blockquote>
   <p>Help &gt; About PhaseLens &gt; Copy citation.</p>
 </div></div>
 
-<footer><div class="wrap">PhaseLens 1.5.0 by Amin Ahmad Amin Al-Zu'bi, Amman, Jordan. <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases">GitHub</a> | <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases">Releases</a> | <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/issues">Issues</a></div></footer>
+<footer><div class="wrap">PhaseLens 1.0.1 by Amin Ahmad Amin Al-Zu'bi, Amman, Jordan. <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases">GitHub</a> | <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases">Releases</a> | <a href="https://github.com/ameenalzubi0-bit/PhaseLens-releases/issues">Issues</a></div></footer>
 </body>
 </html>
